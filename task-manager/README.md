@@ -51,7 +51,7 @@ npm install
 npm run dev
 ```
 
-The frontend runs on `http://localhost:5173`. Requests to `/api/*` are proxied to `http://localhost:8080` (configured in `vite.config.js`).
+The frontend runs on `http://localhost:5173`. Requests to `/api/*` are proxied to `http://localhost:8080`.
 
 ## How Auth Works
 
